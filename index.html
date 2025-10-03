@@ -1,0 +1,55 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css.css">
+</head>
+<body>
+<!-- Interfaz del Juego -->
+ <!-- · 3 botones para las opciones (Piedra, Papel, Tijera) -->
+<!-- · Marcador de puntuación para jugador y computadora -->
+<!-- · Área de mensajes para mostrar resultados -->
+<!-- · Botón de reinicio -->
+<!-- Mecánica del Juego -->
+<!-- El jugador selecciona una opción -->
+<!-- La computadora genera una selección aleatoria -->
+<!-- Se comparan las elecciones y se determina el ganador -->
+<!-- Se actualiza el marcador -->
+
+
+ <!-- TITULO -->
+ <h1>Piedra - Papel - Tijera</h1>
+
+
+ <!-- 3 BOTONES -->
+ <div id="botones">
+     <button class="btn" id="Piedra">Piedra</button>
+     <button class="btn" id="Papel">Papel</button>
+     <button class="btn" id="Tijera">Tijera</button>
+ </div>
+
+
+ <!-- JUGADORES -->
+  <div id="JUGADORES">
+    jugador : <span id="Jugador"> 0</span>     |
+    Computadora : <span id="Computadora"> 0</span> 
+  </div>
+
+  <!-- MENSAJE -->
+   <div id="Mensaje">Haz tu eleccion!!</div>
+
+
+  <!-- Boton de reinicio -->
+   <div id="container-btn-reiniciar">
+        <button id="Reiniciar">Reiniciar</button>
+   </div>
+
+
+
+    <script src="js.js"></script>
+</body>
+</html>

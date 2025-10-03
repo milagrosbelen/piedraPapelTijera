@@ -1,0 +1,155 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    
+}
+
+/* cuerpo del interfaz */
+body{
+    height: 100vh;
+    background: linear-gradient(180deg, #87CEFA, #4682B4);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-content: center;
+    align-items: center;
+    color: #000000;
+    text-shadow:2px 2px 5px #000000;
+}
+
+/* titulo */
+h1{
+    font-size: 4rem;
+    margin-bottom: 20px;
+    color: #fff;
+    letter-spacing: 2px;
+}
+
+/* BOTONES */
+#botones {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 15px;
+}
+
+#botones .btn {
+    margin: 20px;
+    padding: 25px;
+    width: 110px;
+    font-weight: bold;
+    border-radius: 30px;
+    border: none;
+    box-shadow: 2px 2px 5px rgb(60, 60, 60);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#botones .btn:hover {
+    margin: 20px;
+    padding: 25px;
+    width: 110px;
+    border-radius: 30px;
+    border: none;
+    background-color:#FFD700 ;
+    transform: scale(1.1);
+}
+
+/* jugadores */
+#JUGADORES{
+    color: #fff;
+    display: flex;
+    background-color:#0067a8;
+    margin: 10px;
+    padding: 20px;
+    font-size: 25px;
+    border-radius: 15px;
+    box-shadow: 0 6px 8px rgba(0,0,0,0.25);
+}
+
+/* mensaje */
+#Mensaje{
+    color: #fff;
+    display: flex;
+    background-color:transparent    ;
+    margin: 10px;
+    padding: 20px;
+    font-size: 25px;
+    border-radius: 15px;
+    box-shadow: 0 6px 8px rgba(0,0,0,0.25);
+    margin-top: 20px;
+}
+
+
+/* boton de reiniciar */
+
+
+#container-btn-reiniciar {
+  margin-top: 20px;
+}
+
+
+
+#Reiniciar{
+    color: #fff;
+    margin: 20px;
+    padding: 16px 25px;
+    width: 170px;
+    font-size: 1.2rem;
+    border-radius: 18px;
+    border: none;
+    box-shadow: 2px 2px 5px rgb(60, 60, 60);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    background: #ff4b5c;
+    font-weight: bold;
+}
+
+#Reiniciar:hover{
+    background-color:#ff6b81 ;
+    transform: scale(1.1);
+}
+
+
+
+/* para verlo en pantallas moviles */
+@media (max-width: 600px) {
+  h1 {
+    font-size: 2rem;  
+    margin-top: 2rem;
+  }
+
+  #botones {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    gap: 0;
+  }
+
+  #botones .btn {
+    width: 70%;  
+    padding: 15px;
+    font-size: 1rem;
+  }
+    #botones .btn:hover {
+    width: 80%;  
+    padding: 12px;
+    font-size: 1rem;
+    background-color:#FFD700 ;
+    transform: scale(1.2);
+  }
+
+  #JUGADORES, #Mensaje {
+    font-size: 18px;
+    padding: 10px;
+    text-align: center;
+  }
+
+  #Reiniciar {
+    width: 80%;
+    font-size: 1rem;
+    padding: 10px;
+  }
+}
